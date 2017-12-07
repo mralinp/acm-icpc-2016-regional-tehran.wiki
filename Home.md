@@ -9,5 +9,5 @@ assum x is in come:
 you Have to cheack to see wheter a sequence maches with the primery sequence or not with the following maching rull:
 assum A and B be the primary and the secondary sequences.
 for each A[i] and B[i] if A[i]>=B[i] two sequences are mached and they're not otherwise.
-###You can do brute-force!
+### You can do brute-force!
 ## Problem C
