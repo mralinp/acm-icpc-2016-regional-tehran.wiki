@@ -18,3 +18,9 @@ Problem is about a kind of sorting with difderent priorities. We have some voter
 3. in the case of tie again the logo with the highesat second votes number is the winner.
 4. and if still haveing tie you have to print all winner logos ID in increasing order...
 ## Problem D
+Here you are given some permutation of numbers from 1 to n and you have to generate a permutation of that numbers that has a condition:
+In your permutation if number A comes before number B then at least in half of the permutations A has to become before B.
+if we want to take a number before other one we have to see if that is possible or not!
+
+Our solution is to make a priority graph for the numbers and do some thing like topological sorting for that graph.
+In that graph nodes are numbers 1, 2, 3, ..., n and edge(u,v) exists if there existes n/2 given permutations in them number u becomes before v
