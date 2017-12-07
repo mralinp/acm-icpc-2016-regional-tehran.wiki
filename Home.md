@@ -23,4 +23,13 @@ In your permutation if number A comes before number B then at least in half of t
 if we want to take a number before other one we have to see if that is possible or not!
 
 Our solution is to make a priority graph for the numbers and do some thing like topological sorting for that graph.
-In that graph nodes are numbers 1, 2, 3, ..., n and edge(u,v) exists if there existes n/2 given permutations in them number u becomes before v
+In that graph nodes are numbers 1, 2, 3, ..., n and edge(u,v) exists if there existes n/2 given permutations that in all of them number u becomes before v.
+after creating that graph we can sort the nodes by thir inner degree and pick the bigest one and place it in the answer stack and decrese inner degree of other nodes that has an income edge from that node(node that we picked it up)
+and sort nodes again and do it till the last node.
+if greatest inner degree is less than n-i then we can say there is no solution for that graph!(why?)
+
+Finally we can print the answer by picking them from the top of stack and for determinning this setuation that says "If there exists more than one solutions print that one is lexicographically smaller!"
+add to sorting conditions, this condition too:
+
+If inner dgree a and b is equal them compair number a and number b.
+  
