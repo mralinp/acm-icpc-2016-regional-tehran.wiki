@@ -34,5 +34,11 @@ add to sorting conditions, this condition too:
 If inner dgree of nodes "a" and "b" is equal them compair number "a" and number "b".
 
 ## Problem E
-
+## Problem F
+## Problem G
+## Problem H
+## Problem I
+## Priblem J
+## Problem K
+## Problem L
   
