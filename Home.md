@@ -32,4 +32,7 @@ Finally we can print the answer by picking them from the top of stack and, to sa
 add to sorting conditions, this condition too:
 
 If inner dgree of nodes "a" and "b" is equal them compair number "a" and number "b".
+
+## Problem E
+
   
