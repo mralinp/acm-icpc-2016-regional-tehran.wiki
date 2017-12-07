@@ -31,5 +31,5 @@ if greatest inner degree is less than n-i then we can say there is no solution f
 Finally we can print the answer by picking them from the top of stack and, to satisfy this situation that says "If there exists more than one solutions print that one is lexicographically smaller!"
 add to sorting conditions, this condition too:
 
-If inner dgree a and b is equal them compair number a and number b.
+If inner dgree of nodes "a" and "b" is equal them compair number "a" and number "b".
   
